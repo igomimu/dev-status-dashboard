@@ -1,0 +1,8 @@
+{
+    "device_name": "YOGAPro-WSL",
+    "api_url": "http://localhost:3000/api/report",
+    "repos": [
+        "~/projects/dev-status-dashboard",
+        "~/projects/igopon"
+    ]
+}

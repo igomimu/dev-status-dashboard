@@ -1,0 +1,16 @@
+{
+    "device_name": "YOGAPro-WSL",
+    "api_url": "http://localhost:3000/api/report",
+    "repos": [
+        "~/projects/dev-status-dashboard",
+        "~/projects/igopon",
+        "~/projects/league-qualification-probability",
+        "~/.nvm",
+        "~/chrome-devtools-mcp",
+        "~/projects/VibeWorks-Yogapro-Wsl/igopon",
+        "~/projects/VibeWorks-Yogapro-Wsl/kishi-data",
+        "~/projects/VibeWorks.backup_20251014_210641/Projects/go-app",
+        "~/projects/VibeWorks.backup_20251014_210641/Projects/kishi-data",
+        "~/projects/VibeWorks.backup_20251014_210641/VibeWorks/Outputs/sgf_files"
+    ]
+}
